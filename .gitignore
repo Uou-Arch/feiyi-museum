@@ -1,0 +1,30 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+build/
+unpackage/
+dist-ssr/
+*.local
+
+# 运行时数据与素材（体积大，随交付包单独提供）
+server/uploads/
+server/public/assets/
+
+# 日志与密钥
+*.log
+npm-debug.log*
+.tokens.json
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
